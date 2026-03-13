@@ -1,0 +1,6 @@
+CompileFlags:
+  Add: 
+    - "-I/work/include"
+    - "-I/usr/local/include/palabos/externalLibraries"
+    - "-I/usr/local/include/palabos/src"
+    - "-std=c++17"
